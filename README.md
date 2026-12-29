@@ -17,7 +17,7 @@
 Hello, I'm ZhongZN, I am a coding hobbist and have designed [新昌中学智慧学生会](https://st.zjsxczx.cn) & [ZFonts-Plugin](https://github.com/zhongzn/zfonts) .
 
 #### About [新昌中学智慧学生会](https://st.zjsxczx.cn):
-Xinchang High School Smart Student Council is a comprehensive management platform designed for school departments and student organizations. Its features include meeting venue approval workflows, AI-powered content review, member management, activity summary collection, and a Student Council Executive Assistant for administrative support.<br><br>
+Xinchang High School Smart Student Council is a comprehensive management platform designed for school departments and student organizations, which provides versions for the WeChat miniprogram and the website. Its features include meeting venue approval workflows, AI-powered content review, member management, activity summary collection, and a Student Council Executive Assistant for administrative support.<br><br>
 The project has not been open-sourced currently.
 
 #### About [ZFonts-Plugin](https://github.com/zhongzn/zfonts):
